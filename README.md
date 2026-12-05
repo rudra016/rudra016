@@ -7,9 +7,6 @@
 - I turn bold ideas into real software across the stack, always exploring new tech in GenAI, cloud, and sometimes even 3D just for fun.
 
 
-## Code Stats
-![Rudra's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=rudra016&bg_color=293036&color=ffffff&line=9ecbff&point=f97583&area=true&hide_border=true)
-
 ## Tech Stack:
 
   <a href="https://skillicons.dev">
